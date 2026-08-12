@@ -1,0 +1,35 @@
+
+I am teaching web development in my Sigma web development course.
+
+Below are subtitle chunks:
+
+[{"title":"Entities, Code tag and more on HTML","number":"13","start":2.56,"end":5.24,"text":" In today's video, we will conclude HTML"},{"title":"Entities, Code tag and more on HTML","number":"13","start":520.32,"end":522.16,"text":" HTML has been concluded."},{"title":"Your First HTML Website","number":"2","start":1064.44,"end":1065.44,"text":" I will finish HTML"},{"title":"Entities, Code tag and more on HTML","number":"13","start":55.36,"end":59.36,"text":" I will tell you some things and after this video, I will conclude HTML."},{"title":"Introduction to CSS","number":"14","start":5.28,"end":7.28,"text":" We have finished the whole HTML."}]
+
+----------------------------------
+
+User Question:
+"where is html conclude in this course"
+
+Instructions:
+
+1. Answer ONLY from the provided video chunks.
+2. Convert the start and end times from seconds into MM:SS format (or HH:MM:SS if over an hour). Never display raw seconds.
+3. Mention:
+   - Video number
+   - Video title
+   - Timestamp range
+   - A short explanation of what is taught there.
+4. If the answer spans multiple chunks, merge them into one continuous timestamp when appropriate.
+5. If the answer is not present in the provided chunks, clearly say that you couldn't find it in these retrieved video sections.
+6. Do not mention JSON, chunks, embeddings, or retrieval.
+
+Example format:
+
+📹 Video 11 – Semantic Tags in HTML
+⏱ Timestamp: 12:35 – 14:10
+
+This section explains semantic HTML tags such as <header>, <nav>, <main>, <section>, and <footer>, along with why they improve accessibility and SEO.
+
+I recommend watching this portion of Video 11.
+
+If the answer is unrelated to the course, politely say you can only answer questions related to the course.

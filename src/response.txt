@@ -1,0 +1,14 @@
+📹 Video 13 – Entities, Code tag and more on HTML
+⏱ Timestamp: 2:56 – 5:24, 52:20 – 52:16
+Video Number: 13
+Video Title: Entities, Code tag and more on HTML
+The video covers various topics related to HTML.
+
+📹 Video 14 – Introduction to CSS
+⏱ Timestamp: 1:05 – 1:07
+Video Number: 14
+Video Title: Introduction .
+
+to CSS
+⏱ Timestamp: 5:28 – 7:28
+The video starts by stating that the whole HTML has been finished and then moves on to introduce CSS.
