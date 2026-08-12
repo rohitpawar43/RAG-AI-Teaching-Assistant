@@ -163,8 +163,7 @@ RAG-AI-Teaching-Assistant/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repository>.git
-cd <your-repository>
+git clone https://github.com/rohitpawar43/RAG-AI-Teaching-Assistant.git 
 ```
 
 ### 2. Install Dependencies
@@ -294,7 +293,7 @@ AI & Data Science Engineering Student
 **Interests:** AI • Machine Learning • NLP • Generative AI • RAG • LLMs • Data Science
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohit-pawar-986166326/)
 
 ---
 
