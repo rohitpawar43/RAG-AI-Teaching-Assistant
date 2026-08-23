@@ -8,9 +8,6 @@ os.makedirs("jsons", exist_ok=True)
 
 for audio in os.listdir("audios"):
 
-    # if "_" not in audio:
-    #     continue
-
     number, rest = audio.split("_", 1)
     title = os.path.splitext(rest)[0]
 
